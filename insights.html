@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="theme-color" content="#0D5C6E">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Hydrogeology insights from Aquageo — expert articles on CGWA NOC process, groundwater surveys, contamination studies, dewatering design, and India water regulations.">
+  <meta name="keywords" content="hydrogeology blog India, CGWA NOC guide, groundwater regulation India, HIA report explained, dewatering study guide, water quality BIS 10500">
+  <meta property="og:title" content="Insights — Hydrogeology & Groundwater Articles | Aquageo India">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://aquageo.in/insights.html">
+  <title>Insights — Hydrogeology & Groundwater Articles | Aquageo India</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/main.css">
+  <style>
+    .insights-layout { padding: 80px 32px; background: var(--white); }
+    .insights-layout__inner { max-width: var(--max-width); margin: 0 auto; display: grid; grid-template-columns: 1fr 300px; gap: 60px; align-items: start; }
+    .insights-grid { display: flex; flex-direction: column; gap: 24px; }
+    .insight-card { border: 1px solid var(--cream-dark); border-radius: var(--radius-lg); padding: 28px; transition: all var(--transition); cursor: pointer; }
+    .insight-card:hover { border-color: var(--aqua); box-shadow: var(--shadow-md); transform: translateY(-2px); }
+    .insight-card__meta { display: flex; align-items: center; gap: 14px; margin-bottom: 14px; }
+    .insight-card__tag { font-size: 10px; color: var(--aqua); letter-spacing: 1.5px; text-transform: uppercase; font-weight: 600; font-family: var(--font-mono); background: var(--aqua-light); padding: 3px 10px; border-radius: 4px; }
+    .insight-card__date { font-size: 12px; color: var(--gray-60); }
+    .insight-card__read { font-size: 12px; color: var(--gray-40); margin-left: auto; }
+    .insight-card h2 { font-family: var(--font-display); font-size: 20px; font-weight: 700; color: var(--text-dark); line-height: 1.3; margin-bottom: 10px; letter-spacing: -0.3px; }
+    .insight-card p { font-size: 14px; color: var(--gray-60); line-height: 1.65; margin-bottom: 14px; }
+    .insight-card__link { font-size: 13px; color: var(--teal); font-weight: 600; display: flex; align-items: center; gap: 6px; }
+    .sidebar-card { background: var(--gray-10); border: 1px solid var(--cream-dark); border-radius: var(--radius-lg); padding: 24px; margin-bottom: 20px; position: sticky; top: 90px; }
+    .sidebar-card h3 { font-size: 14px; font-weight: 600; color: var(--text-dark); margin-bottom: 16px; letter-spacing: -0.2px; }
+    .sidebar-topics { display: flex; flex-direction: column; gap: 10px; }
+    .sidebar-topic { display: flex; justify-content: space-between; align-items: center; font-size: 13px; color: var(--gray-60); padding: 8px 0; border-bottom: 1px solid var(--cream-dark); cursor: pointer; transition: color var(--transition); }
+    .sidebar-topic:last-child { border-bottom: none; }
+    .sidebar-topic:hover { color: var(--teal); }
+    .sidebar-topic__count { font-size: 11px; color: var(--gray-40); font-family: var(--font-mono); }
+    .cta-sidebar { background: linear-gradient(135deg, var(--teal), var(--teal-dark)); border-radius: var(--radius-lg); padding: 24px; text-align: center; }
+    .cta-sidebar h3 { font-size: 16px; font-weight: 700; color: var(--white); margin-bottom: 8px; }
+    .cta-sidebar p { font-size: 13px; color: rgba(255,255,255,0.65); margin-bottom: 16px; line-height: 1.5; }
+    .cta-sidebar a { display: block; background: var(--aqua); color: var(--slate-dark); padding: 11px; border-radius: var(--radius-md); font-weight: 600; font-size: 13px; transition: all var(--transition); }
+    .cta-sidebar a:hover { background: var(--aqua-dark); transform: translateY(-1px); }
+    @media(max-width:1024px){ .insights-layout__inner{grid-template-columns:1fr} .sidebar-card{position:static} }
+    @media(max-width:768px){ .insights-layout{padding:60px 24px} .insight-card{padding:20px} }
+  </style>
+</head>
+<body>
+<div id="nav-placeholder"></div>
+
+<section class="page-hero">
+  <div class="page-hero__grid" aria-hidden="true"></div>
+  <div class="page-hero__inner">
+    <nav class="page-hero__breadcrumb" aria-label="Breadcrumb">
+      <a href="index.html">Home</a><span class="sep">›</span><span aria-current="page">Insights</span>
+    </nav>
+    <div class="page-hero__badge"><span>Expert Hydrogeology Commentary · India</span></div>
+    <h1>Groundwater Insights<br><em>From the Field</em></h1>
+    <p class="page-hero__sub">Practical guidance on CGWA regulations, survey methodology, contamination investigations, and water resource management — written by practising hydrogeologists, not marketing teams.</p>
+  </div>
+</section>
+
+<div class="insights-layout">
+  <div class="insights-layout__inner">
+    <main class="insights-grid">
+
+      <article class="insight-card reveal">
+        <div class="insight-card__meta">
+          <span class="insight-card__tag">CGWA NOC</span>
+          <span class="insight-card__date">February 2025</span>
+          <span class="insight-card__read">8 min read</span>
+        </div>
+        <h2>7 Reasons CGWA Rejects Hydrogeological Impact Assessment Reports — And How to Avoid Every One</h2>
+        <p>After reviewing hundreds of rejected NOC applications, we've identified the seven most common failures: missing field data, incorrect water balance methodology, inadequate recharge design, unsigned declarations, wrong district categorisation, outdated CGWB data, and non-standard annexure format. Here's how to avoid each.</p>
+        <span class="insight-card__link">Read article →</span>
+      </article>
+
+      <article class="insight-card reveal">
+        <div class="insight-card__meta">
+          <span class="insight-card__tag">Regulatory</span>
+          <span class="insight-card__date">January 2025</span>
+          <span class="insight-card__read">12 min read</span>
+        </div>
+        <h2>The Complete Guide to CGWA NOC Applications in 2025 — What Changed, What Stayed</h2>
+        <p>CGWA's circular F.No.21-4/2017-GW/3963 updated the NOC process significantly in 2020, and there have been further administrative clarifications since. This guide covers the current requirements, the list of categories requiring NOC, the documentation checklist, and the practical timeline you can expect.</p>
+        <span class="insight-card__link">Read article →</span>
+      </article>
+
+      <article class="insight-card reveal">
+        <div class="insight-card__meta">
+          <span class="insight-card__tag">Methodology</span>
+          <span class="insight-card__date">December 2024</span>
+          <span class="insight-card__read">10 min read</span>
+        </div>
+        <h2>ERT vs. VES: Which Geophysical Method Should You Use for Groundwater Surveys in India?</h2>
+        <p>Electrical Resistivity Tomography (ERT) has largely superseded Vertical Electrical Sounding (VES) for professional hydrogeological surveys — but both still have a place. Here's a technical comparison of accuracy, terrain suitability, cost, and regulatory acceptance for different Indian hydrogeological provinces.</p>
+        <span class="insight-card__link">Read article →</span>
+      </article>
+
+      <article class="insight-card reveal">
+        <div class="insight-card__meta">
+          <span class="insight-card__tag">Contamination</span>
+          <span class="insight-card__date">November 2024</span>
+          <span class="insight-card__read">15 min read</span>
+        </div>
+        <h2>Fluoride in Indian Groundwater: Geology, Distribution, Health Impacts, and Remediation Options</h2>
+        <p>India has the world's largest population affected by fluoride-contaminated drinking water — over 60 million people in 19 states. This article explains the geological controls on fluoride mobilisation, the WHO and BIS:10500 limits, the states and aquifer types most affected, and the defluoridation technologies available at village scale.</p>
+        <span class="insight-card__link">Read article →</span>
+      </article>
+
+      <article class="insight-card reveal">
+        <div class="insight-card__meta">
+          <span class="insight-card__tag">Modelling</span>
+          <span class="insight-date">October 2024</span>
+          <span class="insight-card__read">9 min read</span>
+        </div>
+        <h2>MODFLOW for Dewatering Design: Why Analytical Methods Aren't Enough for Complex Sites</h2>
+        <p>The Dupuit-Forchheimer and Sichardt equations are fine for simple, homogeneous aquifers in open conditions. But most real construction sites — especially in India's hard rock terrain or multi-layered alluvial systems — violate those assumptions. Here's when a full MODFLOW model pays for itself.</p>
+        <span class="insight-card__link">Read article →</span>
+      </article>
+
+      <article class="insight-card reveal">
+        <div class="insight-card__meta">
+          <span class="insight-card__tag">Recharge</span>
+          <span class="insight-card__date">September 2024</span>
+          <span class="insight-card__read">7 min read</span>
+        </div>
+        <h2>How to Design a Recharge Provision That CGWA Will Actually Credit</h2>
+        <p>CGWA requires compensatory recharge equal to extraction — but vague proposals like "we'll install 10 percolation pits" get rejected. This article explains what CGWA reviewers actually want: calculated recharge volumes, design drawings, hydraulic connectivity evidence, and a monitoring commitment.</p>
+        <span class="insight-card__link">Read article →</span>
+      </article>
+
+    </main>
+
+    <aside>
+      <div class="sidebar-card">
+        <h3>Browse by Topic</h3>
+        <div class="sidebar-topics">
+          <div class="sidebar-topic">CGWA NOC &amp; Regulation<span class="sidebar-topic__count">12 articles</span></div>
+          <div class="sidebar-topic">Survey Methodology<span class="sidebar-topic__count">8 articles</span></div>
+          <div class="sidebar-topic">Contamination &amp; Quality<span class="sidebar-topic__count">7 articles</span></div>
+          <div class="sidebar-topic">Groundwater Modelling<span class="sidebar-topic__count">6 articles</span></div>
+          <div class="sidebar-topic">Dewatering &amp; Tunnels<span class="sidebar-topic__count">5 articles</span></div>
+          <div class="sidebar-topic">Recharge &amp; Watershed<span class="sidebar-topic__count">5 articles</span></div>
+          <div class="sidebar-topic">Case Studies<span class="sidebar-topic__count">4 articles</span></div>
+        </div>
+      </div>
+      <div class="cta-sidebar">
+        <h3>Need Expert Advice?</h3>
+        <p>A senior hydrogeologist will respond to your project enquiry within 4 hours.</p>
+        <a href="contact.html">Get Free Assessment →</a>
+      </div>
+    </aside>
+  </div>
+</div>
+
+<div id="footer-placeholder"></div>
+<script src="js/components.js"></script>
+<script src="js/main.js"></script>
+  <script src="js/widgets.js"></script>
+</body>
+</html>

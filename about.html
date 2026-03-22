@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="theme-color" content="#0D5C6E">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Aquageo is India's premier hydrogeology consultancy — 17 years of experience, 200+ projects across 18 states. CGWA-empanelled, ISO-certified team of expert hydrogeologists.">
+  <meta name="keywords" content="Aquageo about, hydrogeology consultants India, CGWA empanelled hydrogeologist, groundwater consultant team, hydrogeology firm India">
+  <meta property="og:title" content="About Aquageo — India's Leading Hydrogeology Consultancy">
+  <meta property="og:description" content="17 years. 200+ projects. 18 states. Meet the team behind India's most rigorous groundwater consultancy.">
+  <meta property="og:type" content="website">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://aquageo.in/about.html">
+  <title>About Aquageo — India's Leading Hydrogeology Consultancy</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/main.css">
+  <style>
+    .about-hero { padding: 130px 32px 80px; background: linear-gradient(150deg, var(--slate-dark) 0%, var(--teal-deeper) 65%, #071e28 100%); position: relative; overflow: hidden; }
+    .about-hero__grid { position: absolute; inset: 0; background-image: linear-gradient(rgba(46,196,182,0.04) 1px, transparent 1px), linear-gradient(90deg, rgba(46,196,182,0.04) 1px, transparent 1px); background-size: 50px 50px; mask-image: radial-gradient(ellipse at 50% 0%, black, transparent 70%); -webkit-mask-image: radial-gradient(ellipse at 50% 0%, black, transparent 70%); }
+    .about-hero__inner { max-width: var(--max-width); margin: 0 auto; position: relative; z-index: 2; display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: center; }
+    .about-hero h1 { font-family: var(--font-display); font-size: clamp(36px, 5vw, 58px); font-weight: 700; color: var(--white); line-height: 1.1; letter-spacing: -1px; margin-bottom: 20px; }
+    .about-hero h1 em { color: var(--aqua); font-style: normal; }
+    .about-hero p { font-size: 17px; color: rgba(255,255,255,0.6); line-height: 1.7; font-weight: 300; margin-bottom: 32px; }
+    .about-hero__milestones { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+    .milestone { background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.08); border-radius: var(--radius-lg); padding: 20px; }
+    .milestone__val { font-family: var(--font-display); font-size: 28px; font-weight: 700; color: var(--white); }
+    .milestone__lbl { font-size: 12px; color: rgba(255,255,255,0.4); margin-top: 4px; }
+
+    .about-story { padding: 100px 32px; background: var(--white); }
+    .about-story__inner { max-width: var(--max-width); margin: 0 auto; display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: start; }
+    .about-story h2 { font-family: var(--font-display); font-size: clamp(26px, 3.5vw, 38px); font-weight: 700; color: var(--text-dark); line-height: 1.2; margin-bottom: 20px; letter-spacing: -0.4px; }
+    .about-story p { font-size: 16px; color: var(--gray-60); line-height: 1.75; margin-bottom: 16px; }
+    .about-story__timeline { display: flex; flex-direction: column; gap: 0; }
+    .timeline-item { display: flex; gap: 20px; padding-bottom: 28px; position: relative; }
+    .timeline-item:not(:last-child)::before { content: ''; position: absolute; left: 17px; top: 36px; bottom: 0; width: 2px; background: var(--cream-dark); }
+    .timeline-item__dot { width: 36px; height: 36px; background: var(--teal); border-radius: 50%; display: flex; align-items: center; justify-content: center; flex-shrink: 0; color: var(--white); font-size: 11px; font-weight: 600; font-family: var(--font-mono); z-index: 1; }
+    .timeline-item__year { font-family: var(--font-mono); font-size: 11px; color: var(--aqua); letter-spacing: 1px; margin-bottom: 4px; }
+    .timeline-item h4 { font-size: 15px; font-weight: 600; color: var(--text-dark); margin-bottom: 4px; }
+    .timeline-item p { font-size: 13.5px; color: var(--gray-60); line-height: 1.55; margin: 0; }
+
+    .team-section { padding: 100px 32px; background: var(--gray-10); }
+    .team-section__inner { max-width: var(--max-width); margin: 0 auto; }
+    .team-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; margin-top: 52px; }
+    .team-card { background: var(--white); border: 1px solid var(--cream-dark); border-radius: var(--radius-xl); padding: 28px; transition: all var(--transition); }
+    .team-card:hover { box-shadow: var(--shadow-md); transform: translateY(-3px); border-color: rgba(13,92,110,0.2); }
+    .team-card__avatar { width: 64px; height: 64px; border-radius: 50%; background: linear-gradient(135deg, var(--teal), var(--aqua)); display: flex; align-items: center; justify-content: center; font-size: 22px; font-weight: 700; color: var(--white); font-family: var(--font-display); margin-bottom: 16px; }
+    .team-card h3 { font-size: 17px; font-weight: 600; color: var(--text-dark); margin-bottom: 4px; }
+    .team-card__role { font-size: 12px; color: var(--aqua); letter-spacing: 1px; text-transform: uppercase; font-weight: 600; font-family: var(--font-mono); margin-bottom: 12px; }
+    .team-card p { font-size: 13.5px; color: var(--gray-60); line-height: 1.65; margin-bottom: 16px; }
+    .team-card__creds { display: flex; flex-wrap: wrap; gap: 6px; }
+    .cred-tag { font-size: 11px; background: var(--cream); color: var(--gray-80); border-radius: 4px; padding: 3px 8px; }
+
+    .values-section { padding: 100px 32px; background: linear-gradient(165deg, var(--slate-dark), var(--teal-deeper)); }
+    .values-section__inner { max-width: var(--max-width); margin: 0 auto; }
+    .values-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; margin-top: 52px; }
+    .value-card { background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.08); border-radius: var(--radius-xl); padding: 28px; }
+    .value-card__num { font-family: var(--font-mono); font-size: 11px; color: rgba(46,196,182,0.5); letter-spacing: 2px; margin-bottom: 16px; }
+    .value-card h3 { font-size: 18px; font-weight: 600; color: var(--white); margin-bottom: 12px; letter-spacing: -0.2px; }
+    .value-card p { font-size: 14px; color: rgba(255,255,255,0.5); line-height: 1.7; }
+
+    .accred-section { padding: 80px 32px; background: var(--cream); }
+    .accred-section__inner { max-width: var(--max-width); margin: 0 auto; }
+    .accred-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; margin-top: 48px; }
+    .accred-card { background: var(--white); border: 1px solid var(--cream-dark); border-radius: var(--radius-lg); padding: 24px; text-align: center; }
+    .accred-card__icon { width: 48px; height: 48px; background: rgba(13,92,110,0.06); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 14px; color: var(--teal); }
+    .accred-card h4 { font-size: 14px; font-weight: 600; color: var(--text-dark); margin-bottom: 6px; }
+    .accred-card p { font-size: 12px; color: var(--gray-60); line-height: 1.5; }
+
+    @media (max-width:1024px) {
+      .about-hero__inner, .about-story__inner { grid-template-columns:1fr; gap:40px; }
+      .team-grid, .values-grid { grid-template-columns:1fr 1fr; }
+      .accred-grid { grid-template-columns:1fr 1fr; }
+    }
+    @media (max-width:768px) {
+      .about-hero { padding:110px 24px 60px; }
+      .team-grid, .values-grid, .accred-grid { grid-template-columns:1fr; }
+      .about-hero__milestones { grid-template-columns:1fr 1fr; }
+    }
+  </style>
+</head>
+<body>
+<div id="nav-placeholder"></div>
+
+<!-- HERO -->
+<section class="about-hero">
+  <div class="about-hero__grid" aria-hidden="true"></div>
+  <div class="about-hero__inner">
+    <div>
+      <nav class="page-hero__breadcrumb" aria-label="Breadcrumb" style="margin-bottom:20px">
+        <a href="index.html">Home</a><span class="sep">›</span><span aria-current="page">About</span>
+      </nav>
+      <h1>India's Most Rigorous<br><em>Hydrogeology Team</em></h1>
+      <p>Since 2008, Aquageo has been delivering groundwater intelligence that projects depend on. Not reports that sit on shelves — data that drives decisions, clears regulators, and protects assets.</p>
+      <div class="about-hero__milestones">
+        <div class="milestone"><div class="milestone__val" data-target="200" data-suffix="+">200+</div><div class="milestone__lbl">Projects delivered</div></div>
+        <div class="milestone"><div class="milestone__val" data-target="18">18</div><div class="milestone__lbl">States covered</div></div>
+        <div class="milestone"><div class="milestone__val" data-target="17">17</div><div class="milestone__lbl">Years in practice</div></div>
+        <div class="milestone"><div class="milestone__val" data-target="98" data-suffix="%">98%</div><div class="milestone__lbl">NOC approval rate</div></div>
+      </div>
+    </div>
+    <div class="data-card reveal reveal-delay-2">
+      <div class="data-card__title">Who We Work With</div>
+      <div class="data-card__metrics">
+        <div class="data-metric"><div class="data-metric__val">Real Estate</div><div class="data-metric__key">CGWA NOC, township feasibility</div></div>
+        <div class="data-metric"><div class="data-metric__val">Industry</div><div class="data-metric__key">HIAs, water audit, compliance</div></div>
+        <div class="data-metric"><div class="data-metric__val">Government</div><div class="data-metric__key">Smart Cities, NABARD, PSUs</div></div>
+        <div class="data-metric"><div class="data-metric__val">EPC / Infra</div><div class="data-metric__key">Tunnels, dewatering, metro</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- OUR STORY -->
+<section class="about-story">
+  <div class="about-story__inner">
+    <div class="reveal">
+      <span class="section-tag">Our Story</span>
+      <h2>Built from Field Experience, Not a Boardroom</h2>
+      <p>Aquageo was founded in 2008 by hydrogeologists who had spent years working for government agencies and international consultancies — and were frustrated by the gap between rigorous science and the reports that actually reached clients.</p>
+      <p>Too many hydrogeology reports in India were being written from district-level secondary data, without a single measurement on the actual project site. They passed through regulatory desks until they didn't — and then projects stalled, developers paid twice, and communities got unreliable water sources.</p>
+      <p>We started Aquageo with one operating principle: every conclusion must be traceable to a field measurement. That principle still governs every project we take on, whether it's a ₹10 lakh CGWA NOC survey or a ₹2 crore basin-scale MODFLOW model.</p>
+      <a href="contact.html" class="btn btn-primary" style="margin-top:8px">Work With Us →</a>
+    </div>
+    <div class="about-story__timeline reveal reveal-delay-2">
+      <div class="timeline-item">
+        <div class="timeline-item__dot">08</div>
+        <div>
+          <div class="timeline-item__year">2008</div>
+          <h4>Aquageo Founded — Bengaluru</h4>
+          <p>Began with 3 hydrogeologists and a single ERT instrument. First project: groundwater survey for a township in Kolar District, Karnataka.</p>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-item__dot">12</div>
+        <div>
+          <div class="timeline-item__year">2012</div>
+          <h4>CGWA Empanelment — Pan-India Scope</h4>
+          <p>Formally empanelled with CGWA. Expanded to North India with a Delhi/NCR office to serve the booming township NOC market.</p>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-item__dot">15</div>
+        <div>
+          <div class="timeline-item__year">2015</div>
+          <h4>GIS & Modelling Practice Established</h4>
+          <p>Dedicated MODFLOW and GIS team established. First major tunnel dewatering study delivered for a highway project in Himachal Pradesh.</p>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-item__dot">19</div>
+        <div>
+          <div class="timeline-item__year">2019</div>
+          <h4>100th Project Milestone</h4>
+          <p>100 projects completed across 12 states. ISO 9001:2015 certification awarded. NABL-accredited lab partnerships formalised.</p>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-item__dot">25</div>
+        <div>
+          <div class="timeline-item__year">2025</div>
+          <h4>200+ Projects, 18 States, 6 Service Lines</h4>
+          <p>Full-spectrum groundwater consultancy serving real estate, industry, government, infrastructure, and rural development clients across India.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TEAM -->
+<section class="team-section" id="team">
+  <div class="team-section__inner">
+    <div class="reveal">
+      <span class="section-tag">Our Team</span>
+      <h2 class="section-title">The People Behind Every Project</h2>
+      <p class="section-sub">Senior hydrogeologists lead every project. Not juniors supervised remotely — the person who signs the report is the person who was on site.</p>
+    </div>
+    <div class="team-grid">
+      <div class="team-card reveal reveal-delay-1">
+        <div class="team-card__avatar">AK</div>
+        <h3>Dr. Arun Kumar</h3>
+        <div class="team-card__role">Founder & Principal Hydrogeologist</div>
+        <p>22 years in hydrogeology. Ex-CGWB regional scientist. PhD from IIT Roorkee in groundwater modelling. Has personally supervised 80+ CGWA NOC submissions.</p>
+        <div class="team-card__creds">
+          <span class="cred-tag">CGWA Empanelled</span>
+          <span class="cred-tag">PhD IIT Roorkee</span>
+          <span class="cred-tag">Ex-CGWB</span>
+        </div>
+      </div>
+      <div class="team-card reveal reveal-delay-2">
+        <div class="team-card__avatar" style="background:linear-gradient(135deg,var(--teal-dark),var(--amber))">PS</div>
+        <h3>Priya Sharma</h3>
+        <div class="team-card__role">Head — GIS & Numerical Modelling</div>
+        <p>MSc Environmental Geosciences, Pune. 14 years of MODFLOW modelling experience across alluvial and hard rock terrains. Lead on all large-scale basin models.</p>
+        <div class="team-card__creds">
+          <span class="cred-tag">MODFLOW Expert</span>
+          <span class="cred-tag">ArcGIS Pro</span>
+          <span class="cred-tag">MT3DMS</span>
+        </div>
+      </div>
+      <div class="team-card reveal reveal-delay-3">
+        <div class="team-card__avatar" style="background:linear-gradient(135deg,#1a5c6e,#2ec4b6)">SR</div>
+        <h3>Suresh Rajan</h3>
+        <div class="team-card__role">Senior Hydrogeologist — South India</div>
+        <p>18 years of field experience across Deccan Trap and Peninsular Gneiss terrains. Specialist in hard rock aquifer characterisation and fractured rock pumping test analysis.</p>
+        <div class="team-card__creds">
+          <span class="cred-tag">Hard Rock Specialist</span>
+          <span class="cred-tag">ERT Expert</span>
+          <span class="cred-tag">CGWA Empanelled</span>
+        </div>
+      </div>
+      <div class="team-card reveal reveal-delay-1">
+        <div class="team-card__avatar" style="background:linear-gradient(135deg,#1a2e44,#0d5c6e)">NP</div>
+        <h3>Nikhil Patil</h3>
+        <div class="team-card__role">Senior Hydrogeologist — West India</div>
+        <p>12 years of experience in alluvial aquifer systems, township CGWA NOCs, and dewatering studies for high-rise basements in Mumbai, Pune, and Ahmedabad.</p>
+        <div class="team-card__creds">
+          <span class="cred-tag">Township NOC</span>
+          <span class="cred-tag">Alluvial Aquifer</span>
+          <span class="cred-tag">Dewatering</span>
+        </div>
+      </div>
+      <div class="team-card reveal reveal-delay-2">
+        <div class="team-card__avatar" style="background:linear-gradient(135deg,#073847,#e8a030)">MS</div>
+        <h3>Meenakshi Singh</h3>
+        <div class="team-card__role">Water Quality & Contamination Lead</div>
+        <p>M.Tech Environmental Engineering, IIT Delhi. Specialist in contamination source apportionment, stable isotope analysis, and NGT-defensible contamination evidence.</p>
+        <div class="team-card__creds">
+          <span class="cred-tag">Isotope Analysis</span>
+          <span class="cred-tag">NABL Protocols</span>
+          <span class="cred-tag">NGT Expert Witness</span>
+        </div>
+      </div>
+      <div class="team-card reveal reveal-delay-3">
+        <div class="team-card__avatar" style="background:linear-gradient(135deg,#2d6a2e,#2ec4b6)">RV</div>
+        <h3>Rajendra Verma</h3>
+        <div class="team-card__role">Head — North India & Government Projects</div>
+        <p>20 years in groundwater resource assessment. Former consultant to NABARD and World Bank-funded rural water projects. Expert in watershed management and rural hydrogeology.</p>
+        <div class="team-card__creds">
+          <span class="cred-tag">NABARD Projects</span>
+          <span class="cred-tag">Watershed Mgmt</span>
+          <span class="cred-tag">Ex-Government</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- VALUES -->
+<section class="values-section">
+  <div class="values-section__inner">
+    <div class="reveal">
+      <span class="section-tag" style="color:rgba(46,196,182,0.7)">Our Values</span>
+      <h2 class="section-title section-title--white">What Drives Every Project Decision</h2>
+    </div>
+    <div class="values-grid">
+      <div class="value-card reveal reveal-delay-1">
+        <div class="value-card__num">01 / RIGOUR</div>
+        <h3>Field Data First. Always.</h3>
+        <p>Every conclusion in an Aquageo report is traceable to a field measurement, a laboratory certificate, or a documented calculation. We do not extrapolate from regional averages when site-specific data is needed and obtainable.</p>
+      </div>
+      <div class="value-card reveal reveal-delay-2">
+        <div class="value-card__num">02 / TRANSPARENCY</div>
+        <h3>You Own the Data, Not Just the Report.</h3>
+        <p>All raw data — borehole logs, pump test records, laboratory certificates, ERT raw files — is included with every deliverable. You should never need to come back to us to access your own project data.</p>
+      </div>
+      <div class="value-card reveal reveal-delay-3">
+        <div class="value-card__num">03 / ACCOUNTABILITY</div>
+        <h3>Senior-Led, Not Junior-Executed.</h3>
+        <p>The senior hydrogeologist who scopes your project leads the field work, interprets the data, and signs the report. We don't have a model where principals sell work and graduates deliver it.</p>
+      </div>
+      <div class="value-card reveal reveal-delay-1">
+        <div class="value-card__num">04 / REGULATORY INTELLIGENCE</div>
+        <h3>We Track CGWA So You Don't Have To.</h3>
+        <p>CGWA's requirements evolve — circulars, format changes, new conditions for over-exploited areas. We track regulatory changes in real time and apply them to every submission, so your NOC doesn't fail on a procedural technicality.</p>
+      </div>
+      <div class="value-card reveal reveal-delay-2">
+        <div class="value-card__num">05 / COMPLETENESS</div>
+        <h3>One Partner, Full Scope.</h3>
+        <p>Survey → modelling → quality → recharge → NOC. We deliberately scope projects to cover the full chain of hydrogeological work so you don't have to coordinate multiple agencies and reconcile conflicting reports.</p>
+      </div>
+      <div class="value-card reveal reveal-delay-3">
+        <div class="value-card__num">06 / RESPONSIVENESS</div>
+        <h3>4-Hour Response. Every Query.</h3>
+        <p>Groundwater problems rarely respect business hours. Our commitment: every project enquiry gets a response from a senior hydrogeologist within 4 business hours. Not a sales person. Not a template email.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ACCREDITATIONS -->
+<section class="accred-section">
+  <div class="accred-section__inner">
+    <div class="reveal">
+      <span class="section-tag">Accreditations & Certifications</span>
+      <h2 class="section-title">Credentials That Matter to Your Regulator</h2>
+    </div>
+    <div class="accred-grid">
+      <div class="accred-card reveal reveal-delay-1">
+        <div class="accred-card__icon"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+        <h4>CGWA Empanelment</h4>
+        <p>Formally empanelled with the Central Ground Water Authority. Reports signed by empanelled professionals have the highest acceptance rate at CGWA.</p>
+      </div>
+      <div class="accred-card reveal reveal-delay-2">
+        <div class="accred-card__icon"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M9 9h6M9 12h6M9 15h4"/></svg></div>
+        <h4>ISO 9001:2015</h4>
+        <p>Quality Management System certified. Consistent, documented processes from field data collection through report delivery.</p>
+      </div>
+      <div class="accred-card reveal reveal-delay-3">
+        <div class="accred-card__icon"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M9 3H5a2 2 0 0 0-2 2v4m6-6h10a2 2 0 0 1 2 2v4M9 3v18m0 0h10a2 2 0 0 0 2-2v-4M9 21H5a2 2 0 0 1-2-2v-4m0 0h18"/></svg></div>
+        <h4>NABL Partner Labs</h4>
+        <p>All water quality analysis conducted through NABL-accredited (ISO 17025:2017) laboratories, ensuring legal admissibility of analytical results.</p>
+      </div>
+      <div class="accred-card reveal reveal-delay-1">
+        <div class="accred-card__icon"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></div>
+        <h4>IS 15500 Compliance</h4>
+        <p>Groundwater surveys conducted per IS 15500 and BIS 14543 standards, ensuring reports meet Bureau of Indian Standards requirements.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-band">
+  <div class="cta-band__inner">
+    <div>
+      <h2>Ready to work with India's most rigorous hydrogeology team?</h2>
+      <p>Tell us about your project and a senior hydrogeologist will respond within 4 hours.</p>
+    </div>
+    <div class="cta-band__actions">
+      <a href="contact.html" class="btn btn-primary">Get a Free Assessment →</a>
+      <a href="projects.html" class="btn btn-outline">See Our Work</a>
+    </div>
+  </div>
+</section>
+
+<div id="footer-placeholder"></div>
+<script src="js/components.js"></script>
+<script src="js/main.js"></script>
+  <script src="js/widgets.js"></script>
+</body>
+</html>

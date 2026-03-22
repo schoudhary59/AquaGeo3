@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="theme-color" content="#0D5C6E">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Aquageo project portfolio — 200+ hydrogeology and groundwater projects across India. CGWA NOCs, dewatering studies, contamination investigations, watershed recharge, and GIS modelling.">
+  <meta name="keywords" content="Aquageo projects, hydrogeology case studies India, CGWA NOC projects, dewatering case study, groundwater contamination India, watershed recharge project">
+  <meta property="og:title" content="Project Portfolio — Aquageo India">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://aquageo.in/projects.html">
+  <title>Project Portfolio — Aquageo India | 200+ Hydrogeology Projects</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/main.css">
+  <style>
+    .projects-filter { padding: 32px; background: var(--white); border-bottom: 1px solid var(--cream-dark); position: sticky; top: 70px; z-index: 50; }
+    .projects-filter__inner { max-width: var(--max-width); margin: 0 auto; display: flex; gap: 10px; flex-wrap: wrap; align-items: center; }
+    .filter-btn { padding: 8px 18px; border-radius: 100px; font-size: 13px; font-weight: 500; border: 1.5px solid var(--cream-dark); color: var(--gray-60); cursor: pointer; transition: all var(--transition); background: none; }
+    .filter-btn.active, .filter-btn:hover { background: var(--teal); color: var(--white); border-color: var(--teal); }
+    .projects-grid-section { padding: 60px 32px 100px; background: var(--gray-10); }
+    .projects-grid-section__inner { max-width: var(--max-width); margin: 0 auto; }
+    .projects-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; margin-top: 0; }
+    .project-card { background: var(--white); border: 1px solid var(--cream-dark); border-radius: var(--radius-xl); overflow: hidden; transition: all var(--transition); }
+    .project-card:hover { box-shadow: var(--shadow-lg); transform: translateY(-4px); border-color: rgba(13,92,110,0.2); }
+    .project-card__header { height: 130px; position: relative; display: flex; flex-direction: column; justify-content: flex-end; padding: 20px; }
+    .project-card__header--1 { background: linear-gradient(135deg, #0d1e30, #0d5c6e); }
+    .project-card__header--2 { background: linear-gradient(135deg, #1a2e44, #1a5c6e); }
+    .project-card__header--3 { background: linear-gradient(135deg, #2a1a0d, #8a4d20); }
+    .project-card__header--4 { background: linear-gradient(135deg, #1a2d1a, #2d6a2e); }
+    .project-card__header--5 { background: linear-gradient(135deg, #1a1a2e, #2e3d7a); }
+    .project-card__header--6 { background: linear-gradient(135deg, #1a2a2a, #0d5c5c); }
+    .project-card__header--7 { background: linear-gradient(135deg, #2e1a1a, #7a3020); }
+    .project-card__header--8 { background: linear-gradient(135deg, #1a2e1a, #40852e); }
+    .project-card__industry { font-size: 11px; background: rgba(255,255,255,0.14); color: rgba(255,255,255,0.9); border-radius: 100px; padding: 4px 12px; font-weight: 500; width: fit-content; }
+    .project-card__service { position: absolute; top: 16px; right: 16px; font-size: 10px; color: var(--aqua); font-family: var(--font-mono); letter-spacing: 1px; }
+    .project-card__body { padding: 22px; }
+    .project-card__body h3 { font-size: 15px; font-weight: 600; color: var(--text-dark); margin-bottom: 8px; line-height: 1.35; letter-spacing: -0.1px; }
+    .project-card__body p { font-size: 13px; color: var(--gray-60); line-height: 1.6; margin-bottom: 16px; }
+    .project-results { display: flex; gap: 16px; flex-wrap: wrap; }
+    .project-result__val { display: block; font-family: var(--font-display); font-size: 18px; font-weight: 700; color: var(--teal); }
+    .project-result__lbl { font-size: 11px; color: var(--gray-60); margin-top: 1px; }
+    .project-card[data-cat].hidden { display: none; }
+    @media(max-width:1024px){ .projects-grid{grid-template-columns:1fr 1fr} }
+    @media(max-width:768px){ .projects-grid{grid-template-columns:1fr} .projects-filter__inner{gap:8px} .projects-grid-section{padding:40px 24px 60px} }
+  </style>
+</head>
+<body>
+<div id="nav-placeholder"></div>
+
+<section class="page-hero">
+  <div class="page-hero__grid" aria-hidden="true"></div>
+  <div class="page-hero__inner">
+    <nav class="page-hero__breadcrumb" aria-label="Breadcrumb">
+      <a href="index.html">Home</a><span class="sep">›</span><span aria-current="page">Projects</span>
+    </nav>
+    <div class="page-hero__badge"><span>200+ Projects · 18 States</span></div>
+    <h1>Proof in<br><em>The Field</em></h1>
+    <p class="page-hero__sub">Real projects. Real challenges. Documented, measurable outcomes. Browse our project portfolio across sectors, services, and geographies.</p>
+    <div class="page-hero__stats">
+      <div class="page-hero__stat"><div class="num" data-target="200" data-suffix="+">200+</div><div class="lbl">Projects delivered</div></div>
+      <div class="page-hero__stat"><div class="num" data-target="18">18</div><div class="lbl">States covered</div></div>
+      <div class="page-hero__stat"><div class="num" data-target="98" data-suffix="%">98%</div><div class="lbl">NOC approval rate</div></div>
+      <div class="page-hero__stat"><div class="num" data-target="17">17</div><div class="lbl">Years in practice</div></div>
+    </div>
+  </div>
+</section>
+
+<div class="projects-filter">
+  <div class="projects-filter__inner">
+    <span style="font-size:12px;color:var(--gray-60);font-family:var(--font-mono);letter-spacing:1px;text-transform:uppercase;margin-right:8px">Filter:</span>
+    <button class="filter-btn active" data-filter="all">All Projects</button>
+    <button class="filter-btn" data-filter="realestate">Real Estate</button>
+    <button class="filter-btn" data-filter="industrial">Industrial</button>
+    <button class="filter-btn" data-filter="infrastructure">Infrastructure</button>
+    <button class="filter-btn" data-filter="government">Government</button>
+    <button class="filter-btn" data-filter="mining">Mining</button>
+    <button class="filter-btn" data-filter="agriculture">Agriculture</button>
+  </div>
+</div>
+
+<section class="projects-grid-section">
+  <div class="projects-grid-section__inner">
+    <div class="projects-grid" id="projectsGrid">
+
+      <div class="project-card reveal" data-cat="realestate" id="pune">
+        <div class="project-card__header project-card__header--1">
+          <span class="project-card__service">HIA · CGWA NOC</span>
+          <span class="project-card__industry">Real Estate · Pune, Maharashtra</span>
+        </div>
+        <div class="project-card__body">
+          <h3>CGWA NOC for 4,200-Unit Township in Groundwater-Stressed Zone</h3>
+          <p>Developer stalled after CGWA rejected previous consultant's HIA. Fresh pumping tests, water balance analysis, and complete recharge design submitted within 30 days.</p>
+          <div class="project-results">
+            <div><span class="project-result__val">42 days</span><span class="project-result__lbl">NOC received</span></div>
+            <div><span class="project-result__val">Zero</span><span class="project-result__lbl">Objections raised</span></div>
+            <div><span class="project-result__val">₹18 Cr</span><span class="project-result__lbl">Project unblocked</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-card reveal reveal-delay-1" data-cat="infrastructure" id="bengaluru">
+        <div class="project-card__header project-card__header--2">
+          <span class="project-card__service">Dewatering · Modelling</span>
+          <span class="project-card__industry">Infrastructure · Bengaluru Metro Phase 3</span>
+        </div>
+        <div class="project-card__body">
+          <h3>Tunnel Dewatering Design for Twin-Bore Metro in Fractured Hard Rock</h3>
+          <p>Fractured aquifer intersecting TBM alignment at 22m depth. MODFLOW seepage modelling, wellpoint design, and 14-month piezometric monitoring across 8 km.</p>
+          <div class="project-results">
+            <div><span class="project-result__val">Zero</span><span class="project-result__lbl">Flood incidents</span></div>
+            <div><span class="project-result__val">8 km</span><span class="project-result__lbl">Alignment monitored</span></div>
+            <div><span class="project-result__val">14 mon</span><span class="project-result__lbl">Monitoring period</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-card reveal reveal-delay-2" data-cat="industrial" id="hyderabad">
+        <div class="project-card__header project-card__header--3">
+          <span class="project-card__service">Contamination Study</span>
+          <span class="project-card__industry">Industrial · Hyderabad Pharma City</span>
+        </div>
+        <div class="project-card__body">
+          <h3>Groundwater Contamination Source Apportionment — API Manufacturing Cluster</h3>
+          <p>Three pharma firms facing MoEF notice. Stable isotope analysis and contaminant plume modelling established natural vs. anthropogenic source boundaries.</p>
+          <div class="project-results">
+            <div><span class="project-result__val">3 firms</span><span class="project-result__lbl">Cleared of liability</span></div>
+            <div><span class="project-result__val">ISO 17025</span><span class="project-result__lbl">Accredited data</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-card reveal" data-cat="agriculture" id="rajasthan">
+        <div class="project-card__header project-card__header--4">
+          <span class="project-card__service">Recharge · Watershed</span>
+          <span class="project-card__industry">Agriculture · Nagaur District, Rajasthan</span>
+        </div>
+        <div class="project-card__body">
+          <h3>Multi-Village Watershed Recharge Programme — Semi-Arid Hard Rock Terrain</h3>
+          <p>NABARD-funded project covering 12 fluoride-affected villages. 48 recharge structures designed, monitored over 2 rain seasons with verified water table recovery.</p>
+          <div class="project-results">
+            <div><span class="project-result__val">2.4 m</span><span class="project-result__lbl">Water table rise</span></div>
+            <div><span class="project-result__val">12</span><span class="project-result__lbl">Villages served</span></div>
+            <div><span class="project-result__val">48</span><span class="project-result__lbl">Structures built</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-card reveal reveal-delay-1" data-cat="realestate">
+        <div class="project-card__header project-card__header--5">
+          <span class="project-card__service">Groundwater Survey · HIA</span>
+          <span class="project-card__industry">Real Estate · Gurugram, Haryana</span>
+        </div>
+        <div class="project-card__body">
+          <h3>Groundwater Feasibility for 1.2 Million sq ft IT Park in Over-Exploited Zone</h3>
+          <p>Gurugram district classified as over-exploited by CGWB. Comprehensive HIA with recharge equal to 150% of extraction approved by CGWA with zero deficiency notice.</p>
+          <div class="project-results">
+            <div><span class="project-result__val">55 days</span><span class="project-result__lbl">NOC received</span></div>
+            <div><span class="project-result__val">Over-exp.</span><span class="project-result__lbl">District category</span></div>
+            <div><span class="project-result__val">0</span><span class="project-result__lbl">Deficiency notices</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-card reveal reveal-delay-2" data-cat="mining">
+        <div class="project-card__header project-card__header--6">
+          <span class="project-card__service">Dewatering · Monitoring</span>
+          <span class="project-card__industry">Mining · Singrauli, Madhya Pradesh</span>
+        </div>
+        <div class="project-card__body">
+          <h3>Open-Cast Coal Mine Pit Dewatering Design — Multi-Seam Alluvial Aquifer</h3>
+          <p>Complex multi-seam alluvial-sandstone aquifer system with high hydraulic connectivity to a perennial river. MODFLOW model with 18-layer representation, wellpoint and pumping well optimisation.</p>
+          <div class="project-results">
+            <div><span class="project-result__val">340 m³/hr</span><span class="project-result__lbl">Managed inflow</span></div>
+            <div><span class="project-result__val">3 seams</span><span class="project-result__lbl">Aquifer layers</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-card reveal" data-cat="government">
+        <div class="project-card__header project-card__header--7">
+          <span class="project-card__service">GIS · Mapping · Modelling</span>
+          <span class="project-card__industry">Government · Vidarbha Region, Maharashtra</span>
+        </div>
+        <div class="project-card__body">
+          <h3>District Groundwater Atlas — 6 Districts, 24,000 km² Mapping</h3>
+          <p>Maharashtra state groundwater board commission. ERT surveys, 400+ well inventory updates, LISS-4 lineament mapping, depth-to-water contour maps, and actionable recharge zone prioritisation atlas.</p>
+          <div class="project-results">
+            <div><span class="project-result__val">6 districts</span><span class="project-result__lbl">Atlas coverage</span></div>
+            <div><span class="project-result__val">400+</span><span class="project-result__lbl">Wells inventoried</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-card reveal reveal-delay-1" data-cat="industrial">
+        <div class="project-card__header project-card__header--8">
+          <span class="project-card__service">Water Quality · Compliance</span>
+          <span class="project-card__industry">Industrial · Ahmedabad, Gujarat</span>
+        </div>
+        <div class="project-card__body">
+          <h3>BIS:10500 Groundwater Quality Validation for Pharmaceutical Manufacturing Unit</h3>
+          <p>New pharma plant requiring annual groundwater quality compliance documentation for FSSAI and GMP audits. Designed 12-well monitoring network, seasonal sampling protocol, and compliance reporting system.</p>
+          <div class="project-results">
+            <div><span class="project-result__val">12 wells</span><span class="project-result__lbl">Monitoring network</span></div>
+            <div><span class="project-result__val">50+</span><span class="project-result__lbl">Parameters tested</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-card reveal reveal-delay-2" data-cat="infrastructure">
+        <div class="project-card__header project-card__header--1">
+          <span class="project-card__service">Dewatering · Seepage</span>
+          <span class="project-card__industry">Infrastructure · Jammu &amp; Kashmir</span>
+        </div>
+        <div class="project-card__body">
+          <h3>Hydropower Headrace Tunnel Seepage Prediction — Hard Rock Granite Terrain</h3>
+          <p>22 km headrace tunnel in high-gradient fractured granite. Lugeon test data integrated with lineament mapping for zone-by-zone inflow prediction. Drainage gallery design with 400m spacing.</p>
+          <div class="project-results">
+            <div><span class="project-result__val">22 km</span><span class="project-result__lbl">Tunnel length</span></div>
+            <div><span class="project-result__val">±8%</span><span class="project-result__lbl">Inflow prediction accuracy</span></div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section class="cta-band">
+  <div class="cta-band__inner">
+    <div>
+      <h2>Have a project that needs this level of rigour?</h2>
+      <p>Tell us about it — a senior hydrogeologist will respond within 4 hours.</p>
+    </div>
+    <div class="cta-band__actions">
+      <a href="contact.html" class="btn btn-primary">Discuss Your Project →</a>
+      <a href="index.html#services" class="btn btn-outline">Our Services</a>
+    </div>
+  </div>
+</section>
+
+<div id="footer-placeholder"></div>
+<script src="js/components.js"></script>
+<script src="js/main.js"></script>
+<script>
+  // Filter functionality
+  const filterBtns = document.querySelectorAll('.filter-btn');
+  const cards = document.querySelectorAll('.project-card');
+  filterBtns.forEach(btn => {
+    btn.addEventListener('click', () => {
+      filterBtns.forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      const filter = btn.dataset.filter;
+      cards.forEach(card => {
+        if (filter === 'all' || card.dataset.cat === filter) {
+          card.classList.remove('hidden');
+        } else {
+          card.classList.add('hidden');
+        }
+      });
+    });
+  });
+</script>
+  <script src="js/widgets.js"></script>
+</body>
+</html>

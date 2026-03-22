@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://aquageo.in/sitemap.xml
+
+# Block crawling of any future admin or CMS paths
+Disallow: /admin/
+Disallow: /cms/
+Disallow: /.vercel/
